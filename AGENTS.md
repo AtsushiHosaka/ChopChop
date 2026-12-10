@@ -1,8 +1,8 @@
 # ChopChop repository instructions
 
-Before starting work, read [Docs/AgentWorkflow.md](Docs/AgentWorkflow.md),
-[DEVELOPMENT_RULES.md](DEVELOPMENT_RULES.md), and the specifications relevant to
-the task. The issue workflow applies equally to Codex and Claude.
+Follow the [shared Issue workflow](Docs/AgentWorkflow.md) for bounded project
+work and handoffs. Read the specifications relevant to the task. When changing
+or verifying Demo or Production behavior, read [DEVELOPMENT_RULES.md](DEVELOPMENT_RULES.md).
 
 Keep Demo and Production work and verification separate, as required by
 `DEVELOPMENT_RULES.md`. Do not mark real-device or production requirements done
